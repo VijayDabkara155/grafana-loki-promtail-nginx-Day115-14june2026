@@ -1,4 +1,4 @@
-Day 114 - Kubernetes Centralized Logging with Grafana, Loki & Promtail
+Day 115 - Kubernetes Centralized Logging with Grafana, Loki & Promtail
 
 Today I built a centralized logging solution on Kubernetes using Grafana, Loki, and Promtail.
 
